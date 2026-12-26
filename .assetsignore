@@ -1,0 +1,16 @@
+.git/
+.github/
+.gitignore
+.wrangler/
+.env*
+.dev.vars*
+node_modules/
+test-results/
+playwright-report/
+tests/
+package*.json
+playwright.config.js
+preview.sh
+README.md
+fonts/README.md
+wrangler.jsonc

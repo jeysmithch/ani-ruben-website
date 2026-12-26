@@ -1,0 +1,12 @@
+{
+  "name": "ani-ruben-website",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:all": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "axe-core": "4.14.1"
+  }
+}
