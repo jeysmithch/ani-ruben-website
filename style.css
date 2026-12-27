@@ -159,12 +159,12 @@
 }
 
 .hero-title {
-  font-size: clamp(2rem, 5.35vw, 4.375rem);
+  font-size: clamp(2rem, 5.1vw, 4.125rem);
   font-weight: 800;
   line-height: 1.04;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.03em;
   margin-bottom: var(--space-8);
-  text-wrap: wrap;
+  text-wrap: balance;
 }
 
 .armenian-text {
@@ -358,6 +358,10 @@
 }
 
 .age-tag {
+  display: block;
+  margin-bottom: var(--space-2);
+  letter-spacing: normal;
+  line-height: var(--leading-compact);
   font-size: var(--type-label);
   font-weight: 850;
   color: var(--program-accent);
@@ -382,7 +386,7 @@
 .program-card ul {
   list-style: none;
   line-height: var(--leading-compact);
-  padding-bottom: var(--space-6);
+  padding-bottom: var(--space-3);
 }
 
 .program-card li {
@@ -398,6 +402,16 @@
   font-weight: 900;
 }
 
+.program-worksheet {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target-size);
+  margin: auto var(--inset) var(--space-3);
+  font-size: var(--type-small);
+  line-height: var(--leading-compact);
+}
+
 .program-link {
   display: flex;
   justify-content: space-between;
@@ -405,7 +419,7 @@
   gap: var(--space-2);
   min-height: var(--target-size);
   padding-block: var(--space-4);
-  margin: auto var(--inset) var(--space-1);
+  margin: 0 var(--inset) var(--space-1);
   border-top: 1px solid var(--color-border);
   font: 650 var(--type-body) / var(--leading-compact) var(--font-heading);
   color: var(--program-accent);

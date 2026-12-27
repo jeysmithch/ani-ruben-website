@@ -40,7 +40,9 @@ test('phone age links focus the right program and leave the exact age to the par
     await expect(card).toBeFocused();
     await expect(card.getByRole('heading')).toBeInViewport({ ratio: 1 });
     await page.keyboard.press('Tab');
-    await expect(card.getByRole('link')).toBeFocused();
+    await expect(card.locator('a[download]')).toBeFocused();
+    await page.keyboard.press('Tab');
+    await expect(card.getByRole('link', { name: 'Request a Free Trial for ' + range.toLowerCase(), exact: true })).toBeFocused();
   }
   await page.keyboard.press('Enter');
   await expectDestination(page, 'contact');
@@ -69,8 +71,8 @@ test('each program links to the trial without submitting or overwriting the inqu
   await page.locator('#childAge').selectOption('9');
 
   for (const card of await cards.all()) {
-    const title = await card.getByRole('heading').innerText();
-    const link = card.getByRole('link', { name: title });
+    const age = await card.locator('.age-tag').innerText();
+    const link = card.getByRole('link', { name: 'Request a Free Trial for ' + age.toLowerCase(), exact: true });
     await expect(link).toHaveAttribute('href', '#contact');
     await link.click();
     await expectDestination(page, 'contact');

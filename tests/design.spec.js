@@ -60,7 +60,7 @@ for (const colorScheme of ['light', 'dark']) {
     await expect(page.locator('html')).toHaveCSS('color-scheme', colorScheme);
     await checkTextContrast(page, [
       'body', '.hero-description', '.hero-note', '.highlights li', '.program-card li', '.benefit-card p',
-      '.faq-list summary', '.program-link', '.age-tag', '.trial-steps li', '.alphabet-print a',
+      '.faq-list summary', '.program-link', '.program-worksheet', '.age-tag', '.trial-steps li', '.alphabet-print a',
       '#smallLetter', '#letterPronunciation', '#letterExample', '.resource-card p',
       '#contactForm label', '#parentName', '#childAge', '.recaptcha-notice a',
     ]);

@@ -2,6 +2,12 @@
 
 [Project overview](README.md) · [Release procedure](docs/DEPLOYMENT.md)
 
+## 2026-12-27 · Eastern Armenian lessons and search previews
+
+- Named Eastern Armenian in the homepage title, sharing previews, lesson copy and parent FAQ. The structured data describes both lesson formats and identifies the free trial separately from regular lessons.
+- Replaced program names with age groups and examples for different starting levels. Linked each group to a free worksheet and kept the existing section and download URLs.
+- Added checks for search metadata, lesson markup, program links and consistent age labels.
+
 ## 2026-12-26 · Phase 6 · Documentation and maintenance
 
 - Added guides for content updates, testing, publishing and rollback. Linked them from the README and excluded the guides and changelog from website assets.

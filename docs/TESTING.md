@@ -24,6 +24,7 @@ For verification failures alone, run `npm test -- tests/contact.spec.js -g "veri
 | --- | --- |
 | [contact.spec.js](../tests/contact.spec.js) | Required fields, verification failures, duplicate prevention, timeouts, retries and confirmation |
 | [homepage.spec.js](../tests/homepage.spec.js) | Trial links, age shortcuts, preserved form answers, greeting, FAQ and navigation from the privacy page |
+| [seo.spec.js](../tests/seo.spec.js) | Search and sharing metadata, language FAQ, age labels, worksheet destinations and JSON-LD for the trial and regular lessons |
 | [site.spec.js](../tests/site.spec.js) | Responsive layouts, keyboard navigation, reduced motion, theme persistence, PDF links and email fallback |
 | [design.spec.js](../tests/design.spec.js) | Fonts, icons, selected contrast pairs, forced colors where supported, visible focus and touch targets |
 | [learning.spec.js](../tests/learning.spec.js) | Letter selection, practice and replay, topic filters, previews, dialog focus and access without JavaScript |

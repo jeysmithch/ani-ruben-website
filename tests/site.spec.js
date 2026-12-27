@@ -15,7 +15,7 @@ test.describe('without JavaScript', () => {
 
   test('Armenian heading, programs and contact email remain readable', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('h1 [lang="hy"]')).toHaveText('Սովորիր հայերեն!');
+    await expect(page.locator('#hero [lang="hy"]')).toHaveText('Սովորիր հայերեն!');
     // Playwright considers elements with opacity zero visible.
     await expect(page.locator('.program-card').first()).toHaveCSS('opacity', '1');
     await expect(page.locator('.contact-info')).toHaveCSS('opacity', '1');
